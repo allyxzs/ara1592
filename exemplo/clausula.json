@@ -1,0 +1,77 @@
+{
+  "referenceDate": "2026-12-18",
+  "items": [
+    {
+      "label": "Seat and venue",
+      "amount": 1200,
+      "weight": 5,
+      "done": true,
+      "flag": false,
+      "days": 0,
+      "group": "process"
+    },
+    {
+      "label": "Arbitration rules named",
+      "amount": 0,
+      "weight": 5,
+      "done": true,
+      "flag": false,
+      "days": 0,
+      "group": "process"
+    },
+    {
+      "label": "Number of arbitrators",
+      "amount": 3000,
+      "weight": 4,
+      "done": false,
+      "flag": true,
+      "days": 0,
+      "group": "panel"
+    },
+    {
+      "label": "Language of proceedings",
+      "amount": 800,
+      "weight": 3,
+      "done": false,
+      "flag": false,
+      "days": 0,
+      "group": "process"
+    },
+    {
+      "label": "Appeal limits explained",
+      "amount": 0,
+      "weight": 4,
+      "done": true,
+      "flag": true,
+      "days": 0,
+      "group": "rights"
+    },
+    {
+      "label": "Cost sharing between parties",
+      "amount": 2500,
+      "weight": 5,
+      "done": false,
+      "flag": true,
+      "days": 0,
+      "group": "costs"
+    },
+    {
+      "label": "Confidentiality",
+      "amount": 0,
+      "weight": 2,
+      "done": true,
+      "flag": false,
+      "days": 0,
+      "group": "process"
+    },
+    {
+      "label": "Emergency relief carve-out",
+      "amount": 1500,
+      "weight": 3,
+      "done": false,
+      "flag": true,
+      "days": 0,
+      "group": "rights"
+    }
+  ]
+}
